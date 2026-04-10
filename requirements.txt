@@ -1,0 +1,21 @@
+# Core notebook + Jupyter
+notebook
+jupyterlab
+ipykernel
+
+# Data and ML
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn
+gensim
+nltk
+
+# Extra data/source utilities
+wikipedia
+python-dotenv
+requests
+
+# Live LLM
+openai
